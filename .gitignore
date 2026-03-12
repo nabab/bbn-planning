@@ -1,0 +1,15 @@
+.history
+.vscode
+.idea/
+_DS_STORE*
+.DS_Store
+._.DS_Store
+vendor
+.phpunit.result.cache
+.php_cs.cache
+.env
+composer.lock
+.phpunit.cache/
+[core]
+filemode = false
+*.* text eol=lf
